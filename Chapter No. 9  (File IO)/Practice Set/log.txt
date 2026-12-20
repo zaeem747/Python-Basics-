@@ -1,0 +1,8 @@
+Python is one of the most popular and powerful programming languages in the world today. It was created by Guido van Rossum and first 
+released in 1991. Python is known for its simplicity, readability, and wide range of applications, which makes it an excellent choice 
+for beginners as well as professional programmers.One of the main features of Python is its easy-to-understand syntax. Unlike many
+other programming languages, Python uses simple English-like keywords and avoids complex symbols. This allows programmers to focus more 
+on solving problems rather than worrying about complicated code structures. Because of this simplicity, Python is often recommended as 
+the first programming language for students.Python is a high-level and interpreted language, which means that the code is executed line 
+by line. This makes debugging easier and helps developers quickly identify errors. Python also supports object-oriented programming, as
+well as procedural and functional programming styles, giving programmers flexibility in how they design applications.
